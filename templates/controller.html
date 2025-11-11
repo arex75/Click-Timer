@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Click Timer Controller</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body class="controller-body">
+    <h2>Timer Controller</h2>
+    <div class="input-group">
+      <input type="number" id="hours" class="time-input" placeholder="Hours" min="0" value="0">
+      <span>:</span>
+      <input type="number" id="minutes" class="time-input" placeholder="Minutes" min="0" max="59" value="0">
+      <span>:</span>
+      <input type="number" id="seconds" class="time-input" placeholder="Seconds" min="0" max="59" value="0">
+    </div>
+    <br>
+    <button class="controller-button" onclick="setTimer()">Set</button>
+    <button class="controller-button" onclick="startTimer()">Start</button>
+    <button class="controller-button" onclick="stopTimer()">Stop</button>
+    <button class="controller-button" onclick="resetTimer()">Reset</button>
+
+    <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>
